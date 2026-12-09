@@ -97,14 +97,16 @@ body {
 .nav-links {
   display: flex;
   list-style: none;
-  gap: 22px;
+  gap: 16px;
+  align-items: center;
 }
 
 .nav-links a {
   color: var(--text-muted);
   text-decoration: none;
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 600;
+  white-space: nowrap;
   transition: color 0.2s;
 }
 
@@ -124,10 +126,11 @@ body {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 10px 18px;
+  padding: 10px 16px;
   border-radius: var(--radius-sm);
   font-weight: 700;
   font-size: 14px;
+  white-space: nowrap;
   cursor: pointer;
   text-decoration: none;
   border: 1px solid transparent;
@@ -1001,9 +1004,116 @@ body {
   font-size: 13.5px;
 }
 
+/* MachId Pro Pricing Card */
+.pro-pricing-card {
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr;
+  gap: 32px;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(19, 32, 56, 0.95), rgba(13, 22, 39, 0.98));
+  border: 1px solid var(--border-glow);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.pro-pricing-info h2 {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 12px 0 10px;
+  color: #fff;
+}
+
+.pro-pricing-info p {
+  color: var(--text-muted);
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+.pro-benefits-list {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  font-size: 14.5px;
+  color: var(--text-main);
+}
+
+.pro-benefits-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pro-benefits-list li span:first-child {
+  color: var(--success);
+  font-weight: 800;
+}
+
+.pro-pricing-action {
+  background: rgba(6, 11, 22, 0.65);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 28px 24px;
+  text-align: center;
+}
+
+.pro-price-tag {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 18px;
+}
+
+.pro-currency {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--teal-glow);
+}
+
+.pro-amount {
+  font-size: 44px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #fff;
+}
+
+.pro-period {
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.pro-cta-btn {
+  display: inline-flex;
+  justify-content: center;
+  width: 100%;
+  text-decoration: none;
+  font-size: 15.5px;
+  padding: 14px 20px;
+}
+
+.pro-secure-note {
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+@media screen and (max-width: 980px) {
+  .pro-pricing-card {
+    grid-template-columns: 1fr;
+    padding: 26px;
+  }
+}
+
 .footer a {
   color: #38bdf8;
   text-decoration: none;
+}
+
+@media screen and (max-width: 1120px) {
+  .nav-links {
+    display: none;
+  }
 }
 
 @media screen and (max-width: 980px) {
@@ -1011,9 +1121,6 @@ body {
     height: auto;
     padding: 12px 0;
     gap: 12px;
-  }
-  .nav-links {
-    display: none;
   }
   .mode-selector-bar,
   .pillars-grid {
