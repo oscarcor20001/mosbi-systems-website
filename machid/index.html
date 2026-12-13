@@ -300,42 +300,41 @@
       </div>
     </section>
 
-    <!-- MachId Pro Subscription CTA -->
+    <!-- MachId Free vs Pro Pricing Section -->
     <section class="section" id="pricing">
       <div class="container">
-        <div class="pro-pricing-card">
-          <div class="pro-pricing-info">
-            <span class="mode-tag" data-i18n="pro.badge">LICENCIA COMERCIAL ACTIVA</span>
-            <h2 data-i18n="pro.title">Activa MachId™ Pro para tu Equipo</h2>
-            <p data-i18n="pro.sub">
-              Identificación industrial por IA, diagnóstico multi-nodo, dossiers ejecutivos en PDF de 1 página y exportación nativa a FieldOps Gen Pro™.
-            </p>
-            <ul class="pro-benefits-list">
-              <li><span>✓</span> <span data-i18n="pro.b1">Escaneo forense multimodal e identificación de placas/OEM</span></li>
-              <li><span>✓</span> <span data-i18n="pro.b2">Sistemas distribuidos Multi-Nodo y equivalencias Aftermarket</span></li>
-              <li><span>✓</span> <span data-i18n="pro.b3">Generación ilimitada de Dossiers PDF ejecutivos (1 página)</span></li>
-              <li><span>✓</span> <span data-i18n="pro.b4">Facturación mensual segura procesada por Stripe (MOSBI Systems LLC)</span></li>
-            </ul>
-          </div>
-          <div class="pro-pricing-action">
-            <div class="pro-price-tag">
-              <span class="pro-currency">$</span><span class="pro-amount">9.99</span>
-              <span class="pro-period" data-i18n="pro.price_period">/ mes</span>
+        <div class="section-header pricing-header">
+          <span class="eyebrow" data-i18n="pricing.eyebrow">PLANES Y ACCESO</span>
+          <h2 data-i18n="pricing.title">Empieza Gratis en Campo o Escala a MachId™ Pro</h2>
+          <p data-i18n="pricing.sub">
+            Prueba la precisión forense en tu planta sin tarjeta y desbloquea los 4 modos, auditoría CAPEX y PDFs sin marca de agua cuando tu equipo lo necesite.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Free / Starter Card -->
+          <article class="pricing-card pricing-card-free">
+            <div class="pricing-card-top">
+              <span class="mode-tag pricing-tag-free" data-i18n="free.badge">EMPIEZA EN ANDROID</span>
+              <h3 class="pricing-card-title" data-i18n="free.title">MachId™ Free / Starter</h3>
+              <div class="pro-price-tag pricing-price-left">
+                <span class="pro-currency">$</span><span class="pro-amount">0</span>
+                <span class="pro-period" data-i18n="free.price_period">/ mes</span>
+              </div>
+              <p class="pricing-card-sub" data-i18n="free.sub">
+                Ideal para probar la identificación por IA en campo con maquinaria real antes de suscribirte.
+              </p>
             </div>
-            <a
-              href="https://buy.stripe.com/dRm14g4Ye8PD5Sj0qr3AY00"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-primary pro-cta-btn"
-              data-i18n="pro.cta"
-            >
-              Suscribirse a MachId™ Pro →
-            </a>
-            <p class="pro-secure-note" data-i18n="pro.note">
-              Tarjeta, Apple Pay, Klarna o Cash App Pay • Cancela cuando quieras
-            </p>
-            <div class="pro-play-store-wrap">
-              <span class="pro-play-label" data-i18n="pro.play_label">O descarga la app gratis en Android:</span>
+
+            <ul class="pro-benefits-list pricing-benefits-list">
+              <li><span>✓</span> <span data-i18n="free.b1">5 escaneos IA al mes (1 prueba inmediata sin registro)</span></li>
+              <li><span>✓</span> <span data-i18n="free.b2">Modo 1 (Máquina Completa) y Modo 3 (Sub-Componentes / OEM)</span></li>
+              <li><span>✓</span> <span data-i18n="free.b3">Top Morphological Candidates + Refinamiento en Campo (sin cuota extra)</span></li>
+              <li><span>✓</span> <span data-i18n="free.b4">Ficha técnica PDF con marca de agua</span></li>
+              <li class="pricing-limit-item"><span>—</span> <span data-i18n="free.b5">Sin Modo Multi-Nodo ni Auditoría Financiera CAPEX (IFRS/GAAP)</span></li>
+            </ul>
+
+            <div class="pricing-card-footer">
               <a
                 href="https://play.google.com/store/apps/details?id=com.mosbisystems.machid"
                 target="_blank"
@@ -382,8 +381,52 @@
                   </defs>
                 </svg>
               </a>
+              <p class="pro-secure-note" data-i18n="free.note">
+                Descarga gratuita en Google Play • Sin tarjeta de crédito
+              </p>
             </div>
-          </div>
+          </article>
+
+          <!-- Pro Card -->
+          <article class="pricing-card pricing-card-pro">
+            <div class="pricing-card-top">
+              <span class="mode-tag pricing-tag-pro" data-i18n="pro.badge">RECOMENDADO • PRODUCCIÓN</span>
+              <h3 class="pricing-card-title" data-i18n="pro.title">MachId™ Pro</h3>
+              <div class="pro-price-tag pricing-price-left">
+                <span class="pro-currency">$</span><span class="pro-amount">9.99</span>
+                <span class="pro-period" data-i18n="pro.price_period">/ mes</span>
+              </div>
+              <p class="pricing-card-sub" data-i18n="pro.sub">
+                Para técnicos, contratistas, ingenieros MRO y auditores que trabajan en producción todos los días.
+              </p>
+            </div>
+
+            <ul class="pro-benefits-list pricing-benefits-list">
+              <li><span>✓</span> <span data-i18n="pro.b1">Hasta 500 escaneos IA al mes con motor multimodal v2.3</span></li>
+              <li><span>✓</span> <span data-i18n="pro.b2">Los 4 Modos completos: Máquina, Multi-Nodo, OEM y Auditoría IFRS/US GAAP</span></li>
+              <li><span>✓</span> <span data-i18n="pro.b3">Dossiers PDF ejecutivos limpios (sin marca de agua)</span></li>
+              <li><span>✓</span> <span data-i18n="pro.b4">Exportación nativa a FieldOps Gen Pro™ (Findings → Quotes → Work Orders)</span></li>
+              <li><span>✓</span> <span data-i18n="pro.b5">Facturación mensual segura con Stripe (MOSBI Systems LLC)</span></li>
+            </ul>
+
+            <div class="pricing-card-footer">
+              <a
+                href="https://buy.stripe.com/dRm14g4Ye8PD5Sj0qr3AY00"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary pro-cta-btn"
+                data-i18n="pro.cta"
+              >
+                Suscribirse a MachId™ Pro →
+              </a>
+              <p class="pro-secure-note" data-i18n="pro.note">
+                Tarjeta, Apple Pay, Klarna o Cash App Pay • Cancela cuando quieras
+              </p>
+              <p class="pro-sync-note" data-i18n="pro.sync_note">
+                Inicia sesión en la app con tu correo de Stripe para activar Pro al instante.
+              </p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
