@@ -11,7 +11,7 @@
   <meta property="og:title" content="MOSBI Systems | Intelligent Software for Industrial Operations" />
   <meta property="og:description" content="Software, Artificial Intelligence, Computer Vision and Digital Solutions designed to improve productivity, maintenance, and operational efficiency." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://mosbisystems.com" />
+  <meta property="og:url" content="https://mosbisystems.com/" />
   
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23060a17'/><path d='M22 72V28L50 50L78 28V72' stroke='%2300e5ff' stroke-width='9' stroke-linecap='round' stroke-linejoin='round' fill='none'/><circle cx='50' cy='50' r='6' fill='%230066ff'/></svg>" />
@@ -58,34 +58,20 @@
 
           <svg viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
             <defs>
-              <linearGradient id="infGradMain" x1="25" y1="100" x2="215" y2="100" gradientUnits="userSpaceOnUse">
+              <linearGradient id="mosbiGradUnified" x1="25" y1="120" x2="215" y2="120" gradientUnits="userSpaceOnUse">
                 <stop offset="0%" stop-color="#00f7ff" />
-                <stop offset="45%" stop-color="#00b8ff" />
+                <stop offset="48%" stop-color="#00b8ff" />
                 <stop offset="100%" stop-color="#2563eb" />
               </linearGradient>
-              <linearGradient id="infGradLight" x1="30" y1="35" x2="205" y2="175" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#67ffff" />
-                <stop offset="50%" stop-color="#00d4ff" />
-                <stop offset="100%" stop-color="#3b82f6" />
-              </linearGradient>
-              <linearGradient id="infGradDepth" x1="40" y1="160" x2="200" y2="50" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#0099cc" />
-                <stop offset="50%" stop-color="#0052d4" />
-                <stop offset="100%" stop-color="#1e3a8a" />
-              </linearGradient>
-              <filter id="neonRibbonGlow" x="-20%" y="-20%" width="140%" height="140%">
+              <filter id="neonRibbonGlow" x="-25%" y="-25%" width="150%" height="150%">
                 <feGaussianBlur stdDeviation="5" result="blur" />
                 <feComposite in="SourceGraphic" in2="blur" operator="over" />
               </filter>
             </defs>
-            <path d="M 88 158 C 65 174, 38 164, 38 135 L 38 62 C 38 34, 68 26, 86 46 L 120 82 L 154 46 C 172 26, 202 34, 202 62 L 202 135 C 202 164, 175 174, 152 158 L 136 144"
-              stroke="url(#infGradDepth)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M 88 158 C 65 174, 38 164, 38 135 L 38 62 C 38 34, 68 26, 86 46 L 120 82 L 154 46 C 172 26, 202 34, 202 62 L 202 135 C 202 164, 175 174, 152 158"
-              stroke="url(#infGradMain)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonRibbonGlow)"/>
-            <path d="M 152 158 C 138 148, 128 134, 120 124 C 106 106, 94 94, 78 94 C 60 94, 52 108, 52 118 C 52 130, 62 142, 78 142 C 92 142, 104 132, 120 116 C 136 100, 148 94, 162 94 C 178 94, 188 106, 188 118 C 188 130, 178 142, 162 142 C 148 142, 136 132, 124 120"
-              stroke="url(#infGradDepth)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M 88 158 C 102 146, 112 132, 120 120 C 136 100, 148 94, 162 94 C 178 94, 188 106, 188 118 C 188 132, 176 142, 162 142 C 146 142, 134 130, 120 114 C 106 98, 94 94, 78 94 C 62 94, 52 106, 52 118 C 52 132, 64 142, 78 142 C 92 142, 106 132, 120 116"
-              stroke="url(#infGradLight)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <g filter="url(#neonRibbonGlow)" stroke="url(#mosbiGradUnified)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M 88 158 C 65 174, 38 164, 38 135 L 38 62 C 38 34, 68 26, 86 46 L 120 82 L 154 46 C 172 26, 202 34, 202 62 L 202 135 C 202 164, 175 174, 152 158"/>
+              <path d="M 88 158 C 102 146, 112 132, 120 120 C 136 100, 148 94, 162 94 C 178 94, 188 106, 188 118 C 188 132, 176 142, 162 142 C 146 142, 134 130, 120 114 C 106 98, 94 94, 78 94 C 62 94, 52 106, 52 118 C 52 132, 64 142, 78 142 C 92 142, 106 132, 120 116 C 132 132, 140 148, 152 158"/>
+            </g>
           </svg>
 
         </div>
@@ -174,7 +160,7 @@
 
         <!-- CTAs -->
         <div class="hero-cta-wrapper reveal">
-          <a href="machid/index.html" class="btn btn-primary btn-glow">
+          <a href="machid/" class="btn btn-primary btn-glow">
             <span data-i18n="hero.cta_explore">Explore MachId™ Machine Identifier AI</span>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
@@ -613,7 +599,7 @@
         <div class="flagship-panel reveal">
           <div class="flagship-top">
             <div class="flagship-badge" data-i18n="prod.badge">FLAGSHIP PLATFORM</div>
-            <h2 class="flagship-heading"><a href="machid/index.html" style="color:inherit;text-decoration:none;"><span data-i18n="prod.title">MachId™ Machine Identifier AI</span></a></h2>
+            <h2 class="flagship-heading"><a href="machid/" style="color:inherit;text-decoration:none;"><span data-i18n="prod.title">MachId™ Machine Identifier AI</span></a></h2>
             <p class="flagship-sub">
               <span data-i18n="prod.sub">An AI-powered platform designed to help identify industrial machinery and equipment quickly and accurately.</span>
             </p>
@@ -734,7 +720,7 @@
               <div class="benefits-cta-box">
                 <div class="cta-callout" style="display:flex;flex-direction:column;gap:10px;">
                   <span data-i18n="prod.cta_ready">Ready to deploy MachId™ Machine Identifier AI?</span>
-                  <a href="machid/index.html" class="btn btn-primary btn-block">
+                  <a href="machid/" class="btn btn-primary btn-block">
                     <span data-i18n="prod.cta_interactive">Launch Interactive MachId™ Simulator (v2.0)</span>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                   </a>
@@ -833,7 +819,7 @@
 
               <div class="benefits-cta-box">
                 <div class="cta-callout" style="display:flex;flex-direction:column;gap:10px;">
-                  <a href="fieldops-gen-pro/index.html" class="btn btn-primary btn-block">
+                  <a href="fieldops-gen-pro/" class="btn btn-primary btn-block">
                     <span data-i18n="fo.t_cta">Explore FieldOps Gen Pro</span>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                   </a>
@@ -1368,30 +1354,16 @@
                 <div class="pdf-logo-badge">
                   <svg viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" class="pdf-logo-svg">
                     <defs>
-                      <linearGradient id="pdfInfGradMain" x1="25" y1="100" x2="215" y2="100" gradientUnits="userSpaceOnUse">
+                      <linearGradient id="pdfMosbiGradUnified" x1="25" y1="120" x2="215" y2="120" gradientUnits="userSpaceOnUse">
                         <stop offset="0%" stop-color="#00f7ff" />
-                        <stop offset="45%" stop-color="#00b8ff" />
+                        <stop offset="48%" stop-color="#00b8ff" />
                         <stop offset="100%" stop-color="#2563eb" />
                       </linearGradient>
-                      <linearGradient id="pdfInfGradLight" x1="30" y1="35" x2="205" y2="175" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#67ffff" />
-                        <stop offset="50%" stop-color="#00d4ff" />
-                        <stop offset="100%" stop-color="#3b82f6" />
-                      </linearGradient>
-                      <linearGradient id="pdfInfGradDepth" x1="40" y1="160" x2="200" y2="50" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#0099cc" />
-                        <stop offset="50%" stop-color="#0052d4" />
-                        <stop offset="100%" stop-color="#1e3a8a" />
-                      </linearGradient>
                     </defs>
-                    <path d="M 88 158 C 65 174, 38 164, 38 135 L 38 62 C 38 34, 68 26, 86 46 L 120 82 L 154 46 C 172 26, 202 34, 202 62 L 202 135 C 202 164, 175 174, 152 158 L 136 144"
-                      stroke="url(#pdfInfGradDepth)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M 88 158 C 65 174, 38 164, 38 135 L 38 62 C 38 34, 68 26, 86 46 L 120 82 L 154 46 C 172 26, 202 34, 202 62 L 202 135 C 202 164, 175 174, 152 158"
-                      stroke="url(#pdfInfGradMain)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M 152 158 C 138 148, 128 134, 120 124 C 106 106, 94 94, 78 94 C 60 94, 52 108, 52 118 C 52 130, 62 142, 78 142 C 92 142, 104 132, 120 116 C 136 100, 148 94, 162 94 C 178 94, 188 106, 188 118 C 188 130, 178 142, 162 142 C 148 142, 136 132, 124 120"
-                      stroke="url(#pdfInfGradDepth)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M 88 158 C 102 146, 112 132, 120 120 C 136 100, 148 94, 162 94 C 178 94, 188 106, 188 118 C 188 132, 176 142, 162 142 C 146 142, 134 130, 120 114 C 106 98, 94 94, 78 94 C 62 94, 52 106, 52 118 C 52 132, 64 142, 78 142 C 92 142, 106 132, 120 116"
-                      stroke="url(#pdfInfGradLight)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <g stroke="url(#pdfMosbiGradUnified)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M 88 158 C 65 174, 38 164, 38 135 L 38 62 C 38 34, 68 26, 86 46 L 120 82 L 154 46 C 172 26, 202 34, 202 62 L 202 135 C 202 164, 175 174, 152 158"/>
+                      <path d="M 88 158 C 102 146, 112 132, 120 120 C 136 100, 148 94, 162 94 C 178 94, 188 106, 188 118 C 188 132, 176 142, 162 142 C 146 142, 134 130, 120 114 C 106 98, 94 94, 78 94 C 62 94, 52 106, 52 118 C 52 132, 64 142, 78 142 C 92 142, 106 132, 120 116 C 132 132, 140 148, 152 158"/>
+                    </g>
                   </svg>
                 </div>
                 <div class="pdf-brand-text-col">
@@ -1613,7 +1585,7 @@
   <!-- Interactive JavaScript -->
   <script src="assets/js/translations.js?v=8"></script>
   <script src="assets/js/main.js?v=12"></script>
-  <script src="assets/js/mosbi-chat.js?v=3"></script>
+  <script src="assets/js/mosbi-chat.js?v=4"></script>
 </body>
 </html>
 

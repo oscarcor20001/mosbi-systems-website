@@ -75,7 +75,7 @@
           showLeadForm: false,
           actions: [
             { text: "📋 Solicitar Demostración o Propuesta", query: "agendar demo propuesta" },
-            { text: "👁️ Ver Demo Interactiva MachId™", href: "machid/index.html" }
+            { text: "👁️ Ver Demo Interactiva MachId™", href: "machid/" }
           ]
         },
         fieldops: {
@@ -89,7 +89,7 @@
           showLeadForm: false,
           actions: [
             { text: "📋 Solicitar Demostración o Propuesta", query: "agendar demo propuesta" },
-            { text: "🚀 Explorar FieldOps Gen Pro", href: "fieldops-gen-pro/index.html" }
+            { text: "🚀 Explorar FieldOps Gen Pro", href: "fieldops-gen-pro/" }
           ]
         },
         web_services: {
@@ -188,7 +188,7 @@
           showLeadForm: false,
           actions: [
             { text: "📋 Request Demo or Proposal", query: "agendar demo propuesta" },
-            { text: "👁️ View Interactive MachId™ Demo", href: "machid/index.html" }
+            { text: "👁️ View Interactive MachId™ Demo", href: "machid/" }
           ]
         },
         fieldops: {
@@ -202,7 +202,7 @@
           showLeadForm: false,
           actions: [
             { text: "📋 Request Demo or Proposal", query: "agendar demo propuesta" },
-            { text: "🚀 Explore FieldOps Gen Pro", href: "fieldops-gen-pro/index.html" }
+            { text: "🚀 Explore FieldOps Gen Pro", href: "fieldops-gen-pro/" }
           ]
         },
         web_services: {
@@ -300,7 +300,7 @@
           showLeadForm: false,
           actions: [
             { text: "📋 Demander une Démo ou Proposition", query: "agendar demo propuesta" },
-            { text: "👁️ Voir la Démo Interactive MachId™", href: "machid/index.html" }
+            { text: "👁️ Voir la Démo Interactive MachId™", href: "machid/" }
           ]
         },
         fieldops: {
@@ -314,7 +314,7 @@
           showLeadForm: false,
           actions: [
             { text: "📋 Demander une Démo ou Proposition", query: "agendar demo propuesta" },
-            { text: "🚀 Explorer FieldOps Gen Pro", href: "fieldops-gen-pro/index.html" }
+            { text: "🚀 Explorer FieldOps Gen Pro", href: "fieldops-gen-pro/" }
           ]
         },
         web_services: {
