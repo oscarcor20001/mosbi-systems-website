@@ -18,25 +18,29 @@ This repository contains the official landing page hosted on **GitHub Pages**.
 
 ```
 Mosbi systems/
-├── index.html              # Main page (HTML markup only, ~250 lines)
+├── index.html              # Main page (HTML markup)
 ├── logo.svg                # Official logo — Infinity-M (use this, not PNG)
 ├── CNAME                   # GitHub Pages custom domain
-├── changelog.md            # Version history
+├── robots.txt              # Crawler directives & sitemap reference
+├── sitemap.xml             # Canonical URL sitemap
 ├── README.md               # This file
-├── mach_update.md          # Integration spec for the MachId™ demo page
 ├── .gitignore
 ├── machid/                 # MachId™ Machine Identifier AI (v2.0) interactive demo
 │   ├── index.html
 │   ├── styles.css
 │   ├── app.js
+│   ├── data.js
+│   ├── privacy.html
+│   ├── terms.html
 │   └── assets/
 ├── fieldops-gen-pro/       # FieldOps Gen Pro demo page
-├── docs/                   # Project docs and archived future projects
 └── assets/
     ├── css/
-    │   └── styles.css      # All CSS (2,700+ lines)
+    │   ├── styles.css      # Main site styles
+    │   └── mosbi-chat.css  # AI assistant widget styles
     └── js/
         ├── main.js         # App logic (canvas, scanner, industries, ROI, contact)
+        ├── mosbi-chat.js   # AI assistant widget logic
         └── translations.js # i18n dictionary — EN / ES / FR
 ```
 
@@ -82,7 +86,6 @@ Then visit `http://localhost:8080`.
 | Visual styles (colors, layout, animations) | `assets/css/styles.css` |
 | Interactive logic (scanner, ROI calc, contact form) | `assets/js/main.js` |
 | Translations (EN/ES/FR) | `assets/js/translations.js` |
-| Version history | `changelog.md` |
 
 ---
 

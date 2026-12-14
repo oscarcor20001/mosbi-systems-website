@@ -819,7 +819,7 @@
             '======================================================================',
             'MOSBI SYSTEMS - INFORME TÉCNICO DE VISITA / PROPOSAL DE MAQUINARIA',
             '======================================================================',
-            'DESTINATARIO DE ATENCIÓN: oscar@mosbisys.com',
+            'DESTINATARIO DE ATENCIÓN: info@mosbisystems.com',
             'FECHA Y HORA: ' + new Date().toLocaleString(),
             'IDIOMA DE LA SESIÓN: ' + currentLang.toUpperCase(),
             '',
@@ -846,7 +846,7 @@
             access_key: 'a1ecd886-99f5-4eec-8044-e6a04d3f6553',
             subject: '[MOSBI Proposal / Visita Técnica] ' + nameVal + ' - ' + addressVal,
             name: nameVal,
-            email: emailVal || 'oscar@mosbisys.com',
+            email: emailVal || 'info@mosbisystems.com',
             message: formattedReport,
             from_name: 'MOSBI Systems AI Intake Bot'
           };

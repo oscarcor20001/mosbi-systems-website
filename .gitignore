@@ -1,5 +1,7 @@
 llc docs/
 para stripe/
+modificaciones diciembre/
+_private-docs/
 *.pdf
 *.docx
 
