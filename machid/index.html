@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=2" />
 </head>
 <body>
   <!-- Sticky Topbar -->
@@ -318,7 +318,7 @@
           <!-- Free / Starter Card -->
           <article class="pricing-card pricing-card-free">
             <div class="pricing-card-top">
-              <span class="mode-tag pricing-tag-free" data-i18n="free.badge">EMPIEZA EN ANDROID</span>
+              <span class="mode-tag pricing-tag-free" data-i18n="free.badge">EMPIEZA EN ANDROID &amp; iOS</span>
               <h3 class="pricing-card-title" data-i18n="free.title">MachId™ Free / Starter</h3>
               <div class="pro-price-tag pricing-price-left">
                 <span class="pro-currency">$</span><span class="pro-amount">0</span>
@@ -338,54 +338,72 @@
             </ul>
 
             <div class="pricing-card-footer">
-              <a
-                href="https://play.google.com/store/apps/details?id=com.mosbisystems.machid"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="google-play-badge-link"
-                aria-label="Get it on Google Play"
-              >
-                <svg class="google-play-badge" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 54" width="180" height="54" role="img" aria-label="Get it on Google Play">
-                  <rect x="0.75" y="0.75" width="178.5" height="52.5" rx="7.25" fill="#000000" stroke="#A6A6A6" stroke-width="1.5"/>
-                  <g transform="translate(13, 11)">
-                    <path d="M1.15 0.6C0.82 0.95 0.62 1.48 0.62 2.18V29.82C0.62 30.52 0.82 31.05 1.15 31.4L1.24 31.48L16.72 16V15.8V15.6L1.24 0.52L1.15 0.6Z" fill="url(#gp-blue)"/>
-                    <path d="M21.88 21.16L16.72 16V15.8V15.6L21.88 10.44L22 10.51L28.11 13.98C29.85 14.97 29.85 16.59 28.11 17.59L22 21.06L21.88 21.16Z" fill="url(#gp-yellow)"/>
-                    <path d="M22 21.06L16.72 15.8L1.15 31.4C1.72 32 2.67 32.08 3.74 31.47L22 21.06Z" fill="url(#gp-red)"/>
-                    <path d="M22 10.51L3.74 0.1C2.67 -0.51 1.72 -0.43 1.15 0.17L16.72 15.8L22 10.51Z" fill="url(#gp-green)"/>
-                  </g>
-                  <text x="53" y="19" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em">GET IT ON</text>
-                  <text x="52" y="39" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="20.5" font-weight="700" letter-spacing="-0.02em">Google Play</text>
-                  <defs>
-                    <linearGradient id="gp-blue" x1="15.3" y1="2.2" x2="-5.4" y2="22.9" gradientUnits="userSpaceOnUse">
-                      <stop stop-color="#00A0FF"/>
-                      <stop offset="0.007" stop-color="#00A1FF"/>
-                      <stop offset="0.26" stop-color="#00BEFF"/>
-                      <stop offset="0.512" stop-color="#00D2FF"/>
-                      <stop offset="0.76" stop-color="#00DFFF"/>
-                      <stop offset="1" stop-color="#00E3FF"/>
-                    </linearGradient>
-                    <linearGradient id="gp-yellow" x1="30.6" y1="15.8" x2="0.2" y2="15.8" gradientUnits="userSpaceOnUse">
-                      <stop stop-color="#FFE000"/>
-                      <stop offset="0.409" stop-color="#FFBD00"/>
-                      <stop offset="0.775" stop-color="#FFA500"/>
-                      <stop offset="1" stop-color="#FF9C00"/>
-                    </linearGradient>
-                    <linearGradient id="gp-red" x1="19.1" y1="18.6" x2="-9.1" y2="46.8" gradientUnits="userSpaceOnUse">
-                      <stop stop-color="#FF3A44"/>
-                      <stop offset="1" stop-color="#C31162"/>
-                    </linearGradient>
-                    <linearGradient id="gp-green" x1="-2.9" y1="-8.9" x2="9.7" y2="3.7" gradientUnits="userSpaceOnUse">
-                      <stop stop-color="#32A071"/>
-                      <stop offset="0.069" stop-color="#2DA771"/>
-                      <stop offset="0.476" stop-color="#15CF74"/>
-                      <stop offset="0.801" stop-color="#06E775"/>
-                      <stop offset="1" stop-color="#00F076"/>
-                    </linearGradient>
-                  </defs>
-                </svg>
-              </a>
+              <div class="store-badges-row">
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.mosbisystems.machid"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="store-badge-link google-play-badge-link"
+                  aria-label="Get it on Google Play"
+                >
+                  <svg class="store-badge google-play-badge" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 54" width="180" height="54" role="img" aria-label="Get it on Google Play">
+                    <rect x="0.75" y="0.75" width="178.5" height="52.5" rx="7.25" fill="#000000" stroke="#A6A6A6" stroke-width="1.5"/>
+                    <g transform="translate(13, 11)">
+                      <path d="M1.15 0.6C0.82 0.95 0.62 1.48 0.62 2.18V29.82C0.62 30.52 0.82 31.05 1.15 31.4L1.24 31.48L16.72 16V15.8V15.6L1.24 0.52L1.15 0.6Z" fill="url(#gp-blue)"/>
+                      <path d="M21.88 21.16L16.72 16V15.8V15.6L21.88 10.44L22 10.51L28.11 13.98C29.85 14.97 29.85 16.59 28.11 17.59L22 21.06L21.88 21.16Z" fill="url(#gp-yellow)"/>
+                      <path d="M22 21.06L16.72 15.8L1.15 31.4C1.72 32 2.67 32.08 3.74 31.47L22 21.06Z" fill="url(#gp-red)"/>
+                      <path d="M22 10.51L3.74 0.1C2.67 -0.51 1.72 -0.43 1.15 0.17L16.72 15.8L22 10.51Z" fill="url(#gp-green)"/>
+                    </g>
+                    <text x="53" y="19" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.06em">GET IT ON</text>
+                    <text x="52" y="39" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="20.5" font-weight="700" letter-spacing="-0.02em">Google Play</text>
+                    <defs>
+                      <linearGradient id="gp-blue" x1="15.3" y1="2.2" x2="-5.4" y2="22.9" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#00A0FF"/>
+                        <stop offset="0.007" stop-color="#00A1FF"/>
+                        <stop offset="0.26" stop-color="#00BEFF"/>
+                        <stop offset="0.512" stop-color="#00D2FF"/>
+                        <stop offset="0.76" stop-color="#00DFFF"/>
+                        <stop offset="1" stop-color="#00E3FF"/>
+                      </linearGradient>
+                      <linearGradient id="gp-yellow" x1="30.6" y1="15.8" x2="0.2" y2="15.8" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#FFE000"/>
+                        <stop offset="0.409" stop-color="#FFBD00"/>
+                        <stop offset="0.775" stop-color="#FFA500"/>
+                        <stop offset="1" stop-color="#FF9C00"/>
+                      </linearGradient>
+                      <linearGradient id="gp-red" x1="19.1" y1="18.6" x2="-9.1" y2="46.8" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#FF3A44"/>
+                        <stop offset="1" stop-color="#C31162"/>
+                      </linearGradient>
+                      <linearGradient id="gp-green" x1="-2.9" y1="-8.9" x2="9.7" y2="3.7" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#32A071"/>
+                        <stop offset="0.069" stop-color="#2DA771"/>
+                        <stop offset="0.476" stop-color="#15CF74"/>
+                        <stop offset="0.801" stop-color="#06E775"/>
+                        <stop offset="1" stop-color="#00F076"/>
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                </a>
+                <a
+                  href="https://apps.apple.com/app/machid-machine-identifier-ai/id6853343818"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="store-badge-link app-store-badge-link"
+                  aria-label="Download on the App Store"
+                >
+                  <svg class="store-badge app-store-badge" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 54" width="180" height="54" role="img" aria-label="Download on the App Store">
+                    <rect x="0.75" y="0.75" width="178.5" height="52.5" rx="7.25" fill="#000000" stroke="#A6A6A6" stroke-width="1.5"/>
+                    <g transform="translate(13, 8.5) scale(1.45)">
+                      <path fill="#FFFFFF" d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.83 1.14-1.98 1.01-3.13-.98.04-2.17.65-2.87 1.47-.63.73-1.18 1.9-1.03 3.02 1.09.08 2.21-.54 2.89-1.36z"/>
+                    </g>
+                    <text x="51" y="19" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.02em">Download on the</text>
+                    <text x="50" y="39" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="20.5" font-weight="700" letter-spacing="-0.02em">App Store</text>
+                  </svg>
+                </a>
+              </div>
               <p class="pro-secure-note" data-i18n="free.note">
-                Descarga gratuita en Google Play • Sin tarjeta de crédito
+                Descarga gratuita en Google Play y App Store • Sin tarjeta de crédito
               </p>
             </div>
           </article>
@@ -481,6 +499,6 @@
   </footer>
 
   <script src="./data.js?v=3"></script>
-  <script src="./app.js?v=6"></script>
+  <script src="./app.js?v=7"></script>
 </body>
 </html>

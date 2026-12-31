@@ -1158,21 +1158,32 @@ body {
   color: #7dd3fc;
 }
 
-.google-play-badge-link {
+.store-badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.google-play-badge-link,
+.app-store-badge-link {
   display: inline-flex;
   border-radius: 8px;
   line-height: 0;
   transition: transform 0.2s ease, filter 0.2s ease;
 }
 
-.google-play-badge-link:hover {
+.google-play-badge-link:hover,
+.app-store-badge-link:hover {
   transform: translateY(-2px);
   filter: brightness(1.08);
 }
 
-.google-play-badge {
+.google-play-badge,
+.app-store-badge {
   display: block;
-  width: 190px;
+  width: 172px;
   height: auto;
 }
 
